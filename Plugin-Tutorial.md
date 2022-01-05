@@ -6,6 +6,7 @@ If your not using Visual Studio, just make sure that u attach ``ILeoConsole.dll`
 
 ## 2. The Plugin class
 ```c#
+// https://github.com/BoettcherDasOriginal/LeoConsole-ExamplePlugin/
 // ExamplePlugin.cs
 
 using ILeoConsole;
@@ -50,6 +51,9 @@ namespace LeoConsole_ExamplePlugin
 
 ## 3. Your custom command
 ```c#
+// https://github.com/BoettcherDasOriginal/LeoConsole-ExamplePlugin/
+// randomNumber.cs
+
 using ILeoConsole;
 using ILeoConsole.Plugin;
 using ILeoConsole.Core;
@@ -102,3 +106,4 @@ namespace LeoConsole_ExamplePlugin
 * Description -> the description of your command
 * InputProperties -> the given parameter from the user
 * Command() -> the main function of your command
+
