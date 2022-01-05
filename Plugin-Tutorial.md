@@ -143,7 +143,7 @@ namespace LeoConsole_ExamplePlugin
 
 **Note:** Make sure to set this to your data class in the plugin main class
 
-## 5. Add it to the package manager 
+## 5. Add your Plugin to the package manager 
 
 1. Compile your sources to an .dll file, for example: ``examplePlugin.dll``
 2. Go to https://github.com/BoettcherDasOriginal/LeoConsole/blob/main/PackageList.txt
