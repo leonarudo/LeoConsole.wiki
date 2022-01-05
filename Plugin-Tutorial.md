@@ -1,7 +1,7 @@
 ## 1. Setup your project
 
 If you use Visual Studio 2022 choose: home -> new Project -> class library (.NET 6)<br>
-Than in your project Dependencies -> Add Project Reference -> and add ``ILeoConsole.dll`` which can be found in your LeoConsole installation folder`.
+Than in your project Dependencies -> Add Project Reference -> and add ``ILeoConsole.dll`` which can be found in your LeoConsole installation folder.
 
 If your not using Visual Studio, just make sure that u attach ``ILeoConsole.dll`` to your project
 
