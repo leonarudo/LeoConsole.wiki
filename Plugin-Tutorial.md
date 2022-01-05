@@ -1,7 +1,6 @@
 ## 1. Setup your project
 
-If you use Visual Studio 2022 choose: home -> new Project -> class library (.NET 6)
-
+If you use Visual Studio 2022 choose: home -> new Project -> class library (.NET 6)<br>
 Than Dependencies -> Add Project Reference -> and add ``ILeoConsole.dll`` which can be found in your LeoConsole installation folder`.
 
 If your not using Visual Studio, just make sure that u attach ``ILeoConsole.dll`` to your project
@@ -141,3 +140,18 @@ namespace LeoConsole_ExamplePlugin
 * User -> the current logged in user
 * SavePath -> the current save path
 * DownloadPath -> the current download path
+
+**Note:** Make sure to set this to your data class in the plugin main class
+
+## 5. Add it to the package manager 
+
+1. Compile your sources to an .dll file, for example: ``examplePlugin.dll``
+2. Go to https://github.com/BoettcherDasOriginal/LeoConsole/blob/main/PackageList.txt
+3. Add in a new line: ``pkg -n:yourPluginName -d:yourDirectDownloadLink`` **(Make Sure that the DownloadLink is without ``https://``)**
+<br>For Example: ``pkg -n:examplePlugin -d:github.com/BoettcherDasOriginal/LeoConsole-ExamplePlugin/releases/latest/download/LeoConsole-ExamplePlugin.dll``
+4. Make an Pull Request and wait for me to accept it
+5. Install your Plugin with the package manager:
+   ```
+   pkg update
+   pkg get yourPluginName
+   ```
