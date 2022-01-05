@@ -143,7 +143,13 @@ namespace LeoConsole_ExamplePlugin
 
 **Note:** Make sure to set this to your data class in the plugin main class
 
-## 5. Add your Plugin to the package manager 
+## 6. Debug your Plugin
+1. Go to your LeoConsole installation folder -> data -> plugins
+2. Copy your Plugin dll in to this folder
+3. Start LeoConsole.exe and your plugin should be loaded
+4. Test your Functions and wait for something to go wrong :D
+
+## 7. Add your Plugin to the package manager 
 
 1. Compile your sources to an .dll file, for example: ``examplePlugin.dll``
 2. Go to https://github.com/BoettcherDasOriginal/LeoConsole/blob/main/PackageList.txt
