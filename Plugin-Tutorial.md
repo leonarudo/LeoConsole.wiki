@@ -1,10 +1,12 @@
 ## 1. Setup your project
+
 If you use Visual Studio 2022 choose: home -> new Project -> class library (.NET 6)
 Than Dependencies -> Add Project Reference -> and add ``ILeoConsole.dll`` which can be found in your LeoConsole installation folder`.
 
 If your not using Visual Studio, just make sure that u attach ``ILeoConsole.dll`` to your project
 
 ## 2. The Plugin class
+
 ```c#
 // https://github.com/BoettcherDasOriginal/LeoConsole-ExamplePlugin/
 // ExamplePlugin.cs
@@ -50,6 +52,7 @@ namespace LeoConsole_ExamplePlugin
 * PluginMain() -> is called when LeoConsole loads your plugin
 
 ## 3. Your custom command
+
 ```c#
 // https://github.com/BoettcherDasOriginal/LeoConsole-ExamplePlugin/
 // randomNumber.cs
@@ -107,3 +110,33 @@ namespace LeoConsole_ExamplePlugin
 * InputProperties -> the given parameter from the user
 * Command() -> the main function of your command
 
+**Note:** Make sure to add this command class to your command list in the plugin main class
+
+## 4. Get some Data from the current LeoConsole instance
+
+```c#
+// https://github.com/BoettcherDasOriginal/LeoConsole-ExamplePlugin/
+// randomNumber.cs
+
+using ILeoConsole;
+using ILeoConsole.Plugin;
+using ILeoConsole.Core;
+
+namespace LeoConsole_ExamplePlugin
+{
+    public class ConsoleData : IData
+    {
+        public static User _User;
+        public User User { get { return _User; } set { _User = value; } }
+        public static string _SavePath;
+        public string SavePath { get { return _SavePath; } set { _SavePath = value; } }
+        public static string _DownloadPath;
+        public string DownloadPath { get { return _DownloadPath; } set { _DownloadPath = value; } }
+        public string Version { get { return "?"; } } // this will be removed soon
+    }
+}
+```
+
+* User -> the current logged in user
+* SavePath -> the current save path
+* DownloadPath -> the current download path
