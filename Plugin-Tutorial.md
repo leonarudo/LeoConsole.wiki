@@ -46,4 +46,59 @@ namespace LeoConsole_ExamplePlugin
 * Explanation -> the description of your plugin
 * data -> an interface to the data class from LeoConsole
 * Commands -> a list of all your custom commands
-* PluginMain -> is called when LeoConsole loads your plugin
+* PluginMain() -> is called when LeoConsole loads your plugin
+
+## 3. Your custom command
+```c#
+using ILeoConsole;
+using ILeoConsole.Plugin;
+using ILeoConsole.Core;
+
+namespace LeoConsole_ExamplePlugin
+{
+    public class randomNumber : ICommand
+    {
+        Random rand = new Random();
+
+        public string Name { get { return "randomNumber"; } }
+        public string Description { get { return "generiert einen zuffälligen Code"; } }
+        public Action CommandFunktion { get { return () => Command(); } }
+        private string[] _InputProperties;
+        public string[] InputProperties { get { return _InputProperties; } set { _InputProperties = value; } }
+        public void Command()
+        {
+            try
+            {
+                int length = Convert.ToInt32(InputProperties[1]);
+
+                int Buchstabe;
+                int textOrNumber;
+
+                if (_InputProperties != null)
+                {
+                    Console.WriteLine("Neuer Code: ");
+
+                    for (int i = 0; i < length; i++)
+                    {
+                        else
+                        {
+                            Console.Write(rand.Next(0, 9).ToString());
+                        }
+                    }
+
+                    Console.WriteLine("");
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Exception: " + ex.Message + "\n");
+            }
+        }
+    }
+}
+``` 
+
+* Name -> the name of your command
+* Description -> the description of your command
+* InputProperties -> the given parameter from the user
+* Command() -> the main function of your command
