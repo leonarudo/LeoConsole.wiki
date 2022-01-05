@@ -42,3 +42,8 @@ namespace LeoConsole_ExamplePlugin
 }
 ```
 
+* Name -> the name of your plugin
+* Explanation -> the description of your plugin
+* data -> an interface to the data class from LeoConsole
+* Commands -> a list of all your custom commands
+* PluginMain -> is called when LeoConsole loads your plugin
