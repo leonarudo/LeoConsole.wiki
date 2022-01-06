@@ -160,3 +160,6 @@ namespace LeoConsole_ExamplePlugin
    pkg update
    pkg get yourPluginName
    ```
+
+## Example Plugin
+The complete source code of the sample plugin can be found [here](https://github.com/BoettcherDasOriginal/LeoConsole-ExamplePlugin)
