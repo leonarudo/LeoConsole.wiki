@@ -4,6 +4,7 @@
 * update -> checks for updates to LeoConsole
 * exit -> quits LeoConsole
 * reboot -> reboots LeoConsole
+* reload -> reloads all plugins
 * credits -> shows the credits
 * logout -> logs out the current user
 * newUser -> creates a new User **(root permission needed)**
