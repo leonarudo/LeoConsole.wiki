@@ -161,5 +161,7 @@ namespace LeoConsole_ExamplePlugin
    pkg get yourPluginName
    ```
 
-## Example Plugin
+## Links
 The complete source code of the sample plugin can be found [here](https://github.com/BoettcherDasOriginal/LeoConsole-ExamplePlugin)
+
+An awesome plugin template by [@alexcoder04](https://github.com/alexcoder04) can be found [here](https://github.com/alexcoder04/LeoConsole-PluginTemplate) 
