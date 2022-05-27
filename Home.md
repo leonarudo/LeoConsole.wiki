@@ -21,4 +21,4 @@ With the functions provided by ILeoConsole, colored text output, auto-completion
 - [Enhancements](https://github.com/BoettcherDasOriginal/LeoConsole/labels/enhancement)
 
 ## Roadmap
-- [Roadmap]()
+- [Roadmap](https://github.com/BoettcherDasOriginal/LeoConsole/wiki/Roadmap)
