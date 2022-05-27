@@ -18,7 +18,7 @@ With the functions provided by ILeoConsole, colored text output, auto-completion
 
 ## Issues, Enhancements
 - [Issues](https://github.com/BoettcherDasOriginal/LeoConsole/issues)
-- [Enhancements]()
+- [Enhancements](https://github.com/BoettcherDasOriginal/LeoConsole/labels/enhancement)
 
 ## Roadmap
 - [Roadmap]()
