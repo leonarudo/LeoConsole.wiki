@@ -1,3 +1,10 @@
+# Contents
+- [Upcoming Milestones](#Upcoming-Milestones)
+- [Planned New Features](#Planned-New-Features)
+- [Wiki Roadmap](#Wiki-Roadmap)
+
+***
+
 # Upcoming Milestones
 - [LeoConsole v2.0.0 (June 2022)](#leoconsole-v200-june-2022)
 ***
@@ -28,3 +35,7 @@
 | default Plugins | v2.0.0 |
 | tab completion | v2.0.0 |
 | different settings | v2.0.0 |
+
+***
+
+# Wiki Roadmap
