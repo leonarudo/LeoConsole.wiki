@@ -40,7 +40,6 @@
 
 # Wiki Roadmap
 - Documetation
-  - User Guide (5% finished)
   - Plugin API (0% finished)
   - Config (0% finished)
 - Plugin Tutorial (0% finished) 
