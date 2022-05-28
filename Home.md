@@ -13,7 +13,7 @@ With the functions provided by ILeoConsole, colored text output, auto-completion
 
 ## Getting Started
 - [Install LeoConsole](https://github.com/BoettcherDasOriginal/LeoConsole/releases/latest)
-- [LeoConsole Documentation](https://github.com/BoettcherDasOriginal/LeoConsole/wiki)
+- [LeoConsole Documentation](https://github.com/BoettcherDasOriginal/LeoConsole/wiki/Documetation)
 - [Plugin Tutorial](https://github.com/BoettcherDasOriginal/LeoConsole/wiki)
 
 ## Issues, Enhancements
