@@ -5,6 +5,7 @@
 ## Further information
 * [rmtrash](#rmtrash)
 * [lang](#lang)
+* [dpkg](#dpkg)
 
 ***
 
@@ -24,3 +25,12 @@ The localization language is stored in ``data/var/LeoConsole/config/user.txt``
 ### Usage
 - ``lang`` -> sets the localisation language to ``en`` (English)
 - ``lang 'key'`` -> sets the localisation language to the given key. For example: ``lang en``
+
+## dpkg
+Settings for the default plugins. <br>
+These settings are stored in ``data/var/LeoConsole/config/dpkg.txt``
+
+### Usage
+- ``dpkg`` -> shows all default plugins and all disabled ones
+- ``dpkg disabel 'pkg name'`` -> disables the given default plugin
+- ``dpkg enabel 'pkg name'`` -> enabeles the given default plugin
