@@ -3,8 +3,8 @@
 ![LeoConsoleExample](https://github.com/BoettcherDasOriginal/LeoConsole/blob/main/readme/lc_helpExample.png)
 
 ## Further information
-* [rmtrash](rmtrash)
-* [lang](lang)
+* [rmtrash](#rmtrash)
+* [lang](#lang)
 
 ***
 
