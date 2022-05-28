@@ -1,4 +1,6 @@
 # Upcoming Milestones
+- [LeoConsole v2.0.0 (June 2022)](#leoconsole-v200-june-2022)
+***
 
 ## LeoConsole v2.0.0 (June 2022)
 ### New Features:
@@ -15,6 +17,8 @@
 ### Bug fixes:
 - [arrow-up history isn't working on Linux](https://github.com/BoettcherDasOriginal/LeoConsole/issues/14)
 - [Cannot use console data in PluginMain](https://github.com/BoettcherDasOriginal/LeoConsole/issues/12)
+
+***
 
 # Planned New Features
 | Feature | Implementation |
