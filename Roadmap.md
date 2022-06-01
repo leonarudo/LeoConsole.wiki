@@ -20,7 +20,6 @@
 ### Big Improvements:
 - Plugin API
 - Package System
-- Help Command
 
 ### Bug fixes:
 - [arrow-up history isn't working on Linux](https://github.com/BoettcherDasOriginal/LeoConsole/issues/14)
